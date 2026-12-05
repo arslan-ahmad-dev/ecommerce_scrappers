@@ -1,0 +1,9 @@
+# Virtual environments, caches, secrets
+venv/
+.venv/
+env/
+myenv/
+wenv/
+__pycache__/
+*.py[cod]
+.env
